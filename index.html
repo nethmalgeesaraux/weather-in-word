@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Weather</h1>
+
+    <form id="searchForm" class="search" autocomplete="off">
+      <input id="cityInput" type="text" placeholder="Search city (e.g., London, Cairo, Tokyo)" />
+      <select id="units">
+        <option value="metric">°C, km/h</option>
+        <option value="imperial">°F, mph</option>
+      </select>
+      <button type="submit">Search</button>
+      <button type="button" id="geoBtn" title="Use my location">Use my location</button>
+    </form>
+
+    <div id="status" class="status"></div>
+
+    <div class="row">
+      <section id="current" class="card current hidden"></section>
+      <section id="forecast" class="card forecast hidden"></section>
+    </div>
+
+    
+  </div>
+
+    <script src="/scriipt.js"></script>
+</body>
+</html>
